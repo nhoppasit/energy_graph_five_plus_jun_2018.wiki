@@ -10,8 +10,11 @@
 
 5 May 2018
 
-![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_05_May/0505_states.png)
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_04_May/enco_0505.png)
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_04_May/hEnergy_0505.png)
 
 6 May 2018
 
-![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_06_May/0506_states.png)
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_04_May/enco_0506.png)
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_04_May/hEnergy_0506.png)
+
