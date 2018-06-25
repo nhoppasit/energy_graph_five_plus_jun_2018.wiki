@@ -1,11 +1,10 @@
 11 Jun 2018
 
 ![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_11_Jun/en_0611.png)
-![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_11_Jun/hEnergy_0611.png)
 
 12 Jun 2018
 
-![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_12_Jun/enco_0612.png)
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_12_Jun/en_0612.png)
 ![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_12_Jun/hEnergy_0612.png)
 
 13 Jun 2018
