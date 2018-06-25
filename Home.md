@@ -1,3 +1,15 @@
-Welcome to the energy_graph_five_plus_jun_2018 wiki!
+3 May 2018
 
 ![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_03_May/0503_states.png)
+
+4 May 2018
+
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_04_May/0504_states.png)
+
+5 May 2018
+
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_05_May/0505_states.png)
+
+6 May 2018
+
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_06_May/0506_states.png)
