@@ -1,0 +1,2 @@
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/diff_energy/vs_hEnergy_01.png)
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/diff_energy/vs_hEnergy_02.png)
