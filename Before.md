@@ -5,7 +5,7 @@
 
 4 May 2018
 
-![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_04_May/enco_0504.png)
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_04_May/en_0504.png)
 ![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_04_May/hEnergy_0504.png)
 
 5 May 2018
