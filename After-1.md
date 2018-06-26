@@ -1,6 +1,7 @@
 26 May 2018
 
 ![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_26_May/en_0526.png)
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_26_May/en_0526_2.png)
 ![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_26_May/hEnergy_0526.png)
 
 27 May 2018
@@ -16,5 +17,6 @@
 29 May 2018
 
 ![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_29_May/en_0529.png)
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_29_May/en_0529_2.png)
 ![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_29_May/hEnergy_0529.png)
 
