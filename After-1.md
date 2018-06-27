@@ -18,5 +18,6 @@
 
 ![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_29_May/en_0529.png)
 ![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_29_May/en_0529_2.png)
+![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_29_May/en_0529_3.png)
 ![](https://github.com/nhoppasit/energy_graph_five_plus_jun_2018/blob/master/results_29_May/hEnergy_0529.png)
 
